@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "BT Micro";
+  src: url("https://apipndev-auth.bt.com/fonts/Micro-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
